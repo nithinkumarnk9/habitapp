@@ -1,1 +1,1 @@
-web: gunicorn to.wsgi
+gunicorn to.wsgi
